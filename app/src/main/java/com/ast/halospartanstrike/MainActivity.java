@@ -61,7 +61,7 @@ public class MainActivity extends Activity implements SurfaceHolder.Callback {
         String lang = getIntent().getStringExtra("lang");
         if ("OUYA".equalsIgnoreCase(Build.MANUFACTURER)) ouyaButtons(dir);
         nQuiet(getIntent().getBooleanExtra("quiet", false));
-        nInit(dir.getAbsolutePath(), Storage.own(this).getAbsolutePath(), lang != null ? lang : Locale.getDefault().getLanguage(), Locale.getDefault().getCountry(), tablet, mem);
+        nInit(dir.getAbsolutePath(), Storage.saves(this).getAbsolutePath(), lang != null ? lang : Locale.getDefault().getLanguage(), Locale.getDefault().getCountry(), tablet, mem);
         SurfaceView v = new SurfaceView(this);
         v.getHolder().addCallback(this);
         setContentView(v);

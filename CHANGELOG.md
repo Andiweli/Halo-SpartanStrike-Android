@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- OUYA: game files on a USB drive are now in `Android/data/com.ast.halospartanstrike/files`, the same folder as on the device. Before, they were in `HaloSpartanStrike`.
+- Game files from version 1.0 are moved there at the first start. This takes a moment only, the IPA is not needed again. Saves are not touched.
+- OUYA: game files and saves are found on both the internal storage and the USB drive. The system can change which of the two is the app's own folder, and a save on the other one would not have been found.
+
 ## 1.0
 
 First version of Halo: Spartan Strike for Android and OUYA.

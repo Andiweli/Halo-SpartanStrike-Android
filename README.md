@@ -79,8 +79,10 @@ and tells you.
 
 The import happens only once. The IPA is not needed afterwards and can be removed from the device.
 
-If the app has put the game files on a USB drive or memory card (folder `HaloSpartanStrike` on a USB drive), it has to be
-connected whenever you play.
+The game files are in the folder `Android/data/com.ast.halospartanstrike/files`, on the device or, if it is short of space, on
+a USB drive or memory card. That drive or card has to be connected whenever you play. The saves are in
+`Documents` in the same folder, on an OUYA normally on the device even if the game files are on a USB drive. Uninstalling the
+app can delete this folder including the saves, so copy `Documents` first if you want to keep them.
 
 ## Controls
 
